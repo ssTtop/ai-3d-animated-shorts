@@ -8,6 +8,7 @@ written in code (three.js inside Remotion) and rendered on my own PC.
 
 | Video | Link |
 |---|---|
+| **POV: Lee Zii Jia 2021** — first-person badminton rallies, **25K+ views** | [TikTok](https://www.tiktok.com/@yeam061/video/7721454485746322708) |
 | **One Sentence** — Stanislav Petrov, 1983: the false missile alarm that could have started World War III | [YouTube Shorts](https://youtube.com/shorts/CF5JwKCC4pk) |
 | **POV: Lee Zii Jia** — first-person recreation of rallies from the 2021 All England final | [TikTok](https://www.tiktok.com/@yeam061/video/7713881133791907073) |
 | **Lee Zii Jia 2021 highlights edit** | [TikTok](https://www.tiktok.com/@yeam061/video/7714363936677743890) |
